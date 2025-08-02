@@ -1,5 +1,3 @@
-export default function(){
-    return <div>
-        this is blog page
-    </div>
+export default function blog(){
+    return <div>this is blog page</div>
 }
